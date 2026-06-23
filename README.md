@@ -1,4 +1,4 @@
-**# 🚀 Local Business Growth Analyzer
+*# 🚀 Local Business Growth Analyzer
 
 An AI-powered business intelligence platform that helps local businesses identify growth opportunities through automated audits, performance analysis, and actionable recommendations.
 
@@ -167,12 +167,7 @@ Contributions, suggestions, and feedback are welcome.
 3. Make your changes
 4. Submit a pull request
 
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
 
 ---
 
-### Made with ❤️ to help local businesses grow smarter.**
+### Made with ❤️ to help local businesses grow smarter.*
