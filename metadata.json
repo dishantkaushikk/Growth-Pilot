@@ -1,0 +1,6 @@
+{
+  "name": "GrowthPilot AI",
+  "description": "AI-powered local business growth analyzer and marketing audit roadmap generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
