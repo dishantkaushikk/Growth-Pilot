@@ -66,10 +66,6 @@ Whether you're a café owner, gym manager, salon operator, retail store owner, o
 ### Deployment
 - Vercel
 
-### Development Tools
-- GitHub
-- Google AI Studio
-
 ---
 
 ## 🎯 Problem Statement
